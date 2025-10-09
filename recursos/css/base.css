@@ -1,0 +1,788 @@
+/* Reseteo Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Muy importante para el control de tamaños */
+}
+
+:root {
+    --color-primario: #34495E; /* Gris azulado oscuro, para header/footer */
+    --color-secundario: #2d8bca; /* Azul claro */
+    --color-fondo: #E6E2DF; /* Beige para el body */
+    --color-texto-claro: #ECF0F1; /* Gris claro, para texto sobre oscuro */
+    --color-texto-oscuro: #2C3E50; /* Casi negro, para texto normal */
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    font-family: Arial, sans-serif; /* Puedes cambiarla después */
+    line-height: 1.6;
+    background-color: var(--color-fondo);
+    color: var(--color-texto-oscuro); /* Color de texto general oscuro */   
+}
+
+a {
+    text-decoration: none; /* Quita el subrayado de los enlaces */
+    color: inherit; /* Hereda el color del texto del padre */
+}
+
+ul {
+    list-style: none; /* Quita los puntos de las listas */
+}
+
+img {
+    max-width: 100%; /* Imágenes responsivas por defecto */
+    width: 300px;
+    height: auto;
+    display: block; /* Evita espacios extra debajo de las imágenes */
+}
+
+main {
+    padding: 20px; /* Padding general */
+    padding-top: 100px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+main h2 {
+    text-align: center;
+    color: var(--color-secundario); 
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+main p {
+    text-align: center;
+    font-size: 1em;
+    color: var(--color-texto-oscuro);
+    max-width: 800px;
+    margin: 0 auto 30px auto;
+    line-height: 1.5;
+}
+
+main section p {
+    text-align: center;
+    color: var(--color-texto-oscuro);
+    font-size: 1em;
+    margin-bottom: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.5;
+}
+
+main section h3 {
+    text-align: center;
+    color: var(--color-secundario);
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+main section img {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+main section ul p {
+    font-weight: normal;
+    color: var(--color-texto-oscuro);
+    background-color: #fef5e7; /* Fondo suave para que se note que es respuesta */
+    padding: 10px 15px;
+    border-left: 5px solid var(--color-secundario);
+    border-radius: 6px;
+    margin: 0 auto 15px;
+}
+
+main section ul li {
+    font-weight: normal;
+    margin-bottom: 15px;
+    text-align: center; 
+}
+
+section {
+    margin-bottom: 40px; /* Espacio entre secciones */
+    padding: 20px 0;
+    border-bottom: 1px solid #eee; /* Línea separadora suave */
+}
+
+section ul {
+    display: flex; /* Pone los botones en fila */
+    justify-content: center; /* Centrado horizontal */
+    flex-wrap: wrap; /* Si no entran, se van abajo */
+    gap: 15px; /* Espacio entre botones */
+    padding: 0; 
+}
+
+section ul li button {
+    background-color: var(--color-primario); /* Fondo azul oscuro */
+    color: var(--color-texto-claro); /* Texto clarito */
+    border: none; /* Sin bordes */
+    padding: 10px 20px;
+    border-radius: 6px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+    font-weight: bold;
+    transition: background-color 0.3s; /* Que el cambio de color sea suave */
+}
+
+section ul li button:hover {
+    background-color: var(--color-secundario); 
+}
+
+/*---- HEADER ----*/
+.cabecera-principal {
+    background-color: var(--color-secundario);
+    padding: 15px 20px; /* Padding superior/inferior y lateral */
+    display: flex; /* Habilita Flexbox */
+    justify-content: space-between; /* Espacia el logo y la navegación */
+    align-items: center; /* Centra verticalmente */
+    color: var(--color-texto-claro); /* Texto claro para el header */
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan en pantallas pequeñas */
+    
+    /* efecto sticky y de transparencia */
+    position: fixed; /* Hace que el header se "pegue" */
+    width: 100%;
+    box-sizing: border-box;
+    top: 0;           /* Se pega a la parte superior de la ventana */
+    z-index: 1000;    /* Asegura que esté por encima de otros elementos al hacer scroll */
+
+    /* Transparencia con rgba y efecto de desenfoque */
+    background-color: rgba(52, 73, 94, 0.9); /* Usamos tu color primario (var(--color-primario)) con un 90% de opacidad */
+    backdrop-filter: blur(8px); /* Un desenfoque suave (puedes ajustar los píxeles) */
+    -webkit-backdrop-filter: blur(8px); /* Prefijo para compatibilidad con Safari */
+
+    /* Sombra para que destaque y transición suave */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease, backdrop-filter 0.3s ease;
+}
+
+.cabecera-principal img {
+    height: 50px; /* Tamaño del logo */
+    width: auto;
+}
+
+.nav-principal {
+    display: flex; /* Asegura que la navegación sea un contenedor flex */
+    gap: 20px;     /* Añade 20px de espacio *entre* todos sus hijos directos */
+    align-items: center; /* Asegura que los elementos se centren verticalmente en la nav */
+}
+
+.nav-principal a,
+.menu-principal a {
+    color: var(--color-texto-claro);
+    /* margin-left: 20px;  */
+    font-weight: bold;
+    transition: color 0.3s ease; /* Transición suave al pasar el mouse */
+}
+
+.nav-principal a:hover {
+    color: var(--color-secundario); /* Cambia de color al pasar el mouse */
+}
+
+.seccion-formulario form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fef5e7; /* fondo clarito tipo papel manteca */
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.seccion-formulario form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: var(--color-primario);
+    font-weight: bold;
+}
+
+.seccion-formulario form input,
+.seccion-formulario form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1em;
+    font-family: inherit;
+    background-color: #fff;
+    color: var(--color-texto-oscuro);
+    box-sizing: border-box;
+}
+
+.seccion-formulario form textarea {
+    resize: vertical; /* que se pueda agrandar solo en altura */
+    min-height: 120px;
+}
+
+.seccion-formulario form button {
+    margin-top: 20px;
+    padding: 12px 20px;
+    background-color: var(--color-primario);
+    color: var(--color-texto-claro);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.seccion-formulario form button:hover {
+    background-color: var(--color-secundario);
+}
+
+.pie-principal {
+    background-color: var(--color-primario);
+    color: var(--color-texto-claro);
+    padding: 25px 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap; /* Permite que las columnas se envuelvan */
+    gap: 30px; /* Espacio entre las columnas del footer */
+    text-align: center; /* Centra el texto por defecto */
+}
+
+.pie-principal h2 {
+    color: var(--color-secundario); /* Títulos del footer */
+    margin-bottom: 15px;
+    font-size: 1.6em;
+}
+
+.pie-principal section {
+    border-bottom: none;
+    padding: 0;
+    flex: 1 1 280px; /* Permite que cada sección crezca, encoja, y tenga una base de 280px */
+    max-width: 350px; /* Limita el ancho máximo de cada columna individual */
+}
+
+.pie-principal ul {
+    list-style: none;
+    padding: 0;
+}
+
+.pie-principal section ul {
+    display: block; /* Esto es lo nuevo */
+    text-align: center;
+}
+
+.pie-principal section ul li {
+    margin-bottom: 10px; /* Ya lo tienes, pero lo reafirmo aquí */
+    justify-content: center; /* Ya lo tienes, pero lo reafirmo aquí */
+    margin-left: 0; /* Asegurar que no haya margen izquierdo de otros lados */
+}
+
+.pie-principal ul li {
+    margin-bottom: 10px;
+    display: flex; /* Para alinear ícono con texto */
+    align-items: center;
+    justify-content: center; /* Centra contenido del li */
+}
+
+.pie-principal ul li img {
+    height: 20px; /* Tamaño de los íconos */
+    width: 20px;
+    margin-right: 8px;
+    display: inline-block; /* Asegura que no rompa la línea */
+}
+
+.pie-principal ul li a {
+    color: var(--color-texto-claro);
+    transition: color 0.3s ease;
+}
+
+.pie-principal ul li a:hover {
+    color: var(--color-secundario);
+}
+
+.pie-principal iframe {
+    max-width: 90%; /* Asegura que el mapa sea responsivo */
+    height: 200px; /* Altura fija para el mapa */
+    border-radius: 8px;
+}
+
+
+.zoom-img {
+  transition: transform 0.3s ease;
+}
+
+.zoom-img:hover {
+  transform: scale(1.1);
+}
+
+/* CATALOGOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO */
+/* === PRODUCTOS - Tarjetas con imagen, nombre, precio y botones === */
+.categorias-lista {
+    /* Ya tienes display: flex, justify-content: center, flex-wrap: wrap, gap: 15px, padding: 0 aquí */
+    /* Asegúrate de que esta regla esté en tu CSS: */
+    display: flex; 
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 0;
+    list-style: none; /* Quita los puntos/números de la lista */
+    margin: 20px 0; /* Un poco de margen vertical para la sección */
+}
+
+.categoria-btn {
+    /* Reseteamos paddings y background para que la imagen ocupe todo */
+    background-color: transparent; /* Fondo transparente */
+    color: var(--color-texto-claro);
+    border: none;
+    padding: 0; /* <--- ¡CERO PADDING! */
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+
+    /* Contenedor relativo para posicionar el texto absolutamente */
+    position: relative; /* <--- ¡CLAVE! Permite posicionar hijos absolutamente */
+    display: block; /* Asegura que el botón se comporte como un bloque para width/height */
+    width: 200px; /* <--- Ancho fijo para el botón (ajusta este valor para la imagen) */
+    height: 200px; /* <--- Alto fijo para el botón (ajusta este valor) */
+    overflow: hidden; /* Recorta la imagen si sobresale del border-radius */
+    text-align: center; /* Alinea el texto centralmente */
+
+    /* Borde suave y sombra para el botón */
+    border: 0px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Estilos para la IMAGEN dentro del botón de categoría */
+.categoria-btn img {
+    position: absolute; /* <--- Posiciona la imagen para que llene el botón */
+    top: 0;
+    left: 0;
+    width: 100%; /* La imagen ocupa todo el ancho del botón */
+    height: 100%; /* La imagen ocupa todo el alto del botón */
+    object-fit: cover; /* Recorta la imagen para que cubra el área sin distorsionarse */
+    border-radius: 6px; /* La imagen ahora tiene los mismos bordes redondeados que el botón */
+    transition: transform 0.3s ease;
+    z-index: 1; /* Asegura que la imagen esté detrás del texto */
+
+    display: block; /* Asegura que la imagen se comporte como un bloque para ocupar el 100% */
+    margin: 0;      /* Cero margen */
+    padding: 0
+}
+
+.categoria-btn .categoria-nombre { /* Usamos la nueva clase */
+    position: absolute; /* <--- Posiciona el texto absolutamente */
+    bottom: 8px; /* <--- Lo pega a 10px de la parte inferior del botón */
+    left: 0;
+    width: 100%; /* Ocupa todo el ancho del botón */
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente para que el texto sea legible */
+    color: white; /* Color de texto blanco */
+    padding: 5px 0; /* Relleno vertical para el texto */
+    font-size: 1em;
+    font-weight: bold;
+    text-shadow: 0 0 5px rgba(0,0,0,0.7); /* Sombra de texto para mejorar legibilidad */
+    z-index: 2; /* Asegura que el texto esté encima de la imagen */
+    transition: background-color 0.3s ease;
+}
+
+/* --- Efecto HOVER para los botones de categoría --- */
+.categoria-btn:hover {
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+    transform: scale(1.03); /* Ligeramente más grande al pasar el ratón */
+    border-color: var(--color-secundario); /* Resalta el borde al pasar el ratón */
+}
+
+.categoria-btn:hover img {
+    transform: scale(1.1); /* Ligero zoom en la imagen al pasar el ratón */
+}
+
+.categoria-btn:hover .categoria-nombre {
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo más oscuro para el texto al pasar el ratón */
+}
+
+.productos-catalogo {
+    display: flex; /* Mostramos los productos en fila */
+    flex-wrap: wrap; /* Que se pasen a otra línea si no entran */
+    justify-content: center; /* Centrado horizontal */
+    gap: 30px; /* Espacio entre productos */
+    padding: 20px;
+    min-height: 200px;
+}
+
+.producto-tarjeta {
+    background-color: #fff; /* Fondo blanco de cada tarjeta */
+    border: 1px solid #ddd; /* Borde gris claro */
+    border-radius: 10px; /* Bordes redondeados */
+    padding: 15px;
+    width: 280px; /* Ancho fijo para cada producto */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Sombra suave */
+    text-align: center;
+    transition: transform 0.3s ease; /* Para cuando pasás el mouse */
+}
+
+.producto-tarjeta img {
+    width: 100%; /* Que ocupe todo el ancho de la tarjeta */
+    height: 200px; /* Altura fija para que todas se vean parejitas */
+    object-fit: cover; /* Recorta bien la imagen si hace falta */
+    border-radius: 6px; /* Bordes redondeados */
+    margin-bottom: 10px;
+}
+
+.producto-tarjeta p {
+    font-size: 0.95em;
+    margin-bottom: 8px;
+}
+
+/* === Botones de acción (+, -, Agregar al carrito) === */
+.producto-tarjeta button {
+    margin: 5px 3px;
+    padding: 8px 10px;
+    background-color: var(--color-primario); /* Azul oscuro */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.producto-tarjeta button:hover {
+    background-color: var(--color-secundario); /* Cambia a ladrillo al pasar el mouse */
+}
+
+/* INFORMACIONNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNNN */
+.pregunta {
+    color: var(--color-secundario);
+    font-weight: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.imagen-local-informacion{
+     width: 60%; /* ocupa el 60% del ancho del contenedor */
+    display: block; /* para que funcione el centrado con margin auto */
+    margin: 30px auto; /* espacio arriba y abajo, y centrado horizontal */
+    border-radius: 12px; /* bordes redondeados */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15); /* sombra suave */
+    object-fit: cover; /* mantiene la proporcion y recorta si hace falta */
+    transition: transform 0.3s ease; /* animacion suave al hacer hover */
+}
+
+/* VISITANOSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS */
+.galeria-local {
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 15px; 
+    padding: 20px 0; 
+    border-bottom: none; 
+    margin-bottom: 30px; 
+}
+
+.galeria-local img {
+    width: 100%; 
+    max-width: 300px;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 8px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+
+/* boton carrito compras y resto de links de la barra de navegacion*/
+.menu-principal {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Agrupamos los enlaces en su contenedor propio */
+.menu-links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+
+/* Estilo para el contenedor del carrito */
+.carro-compras {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-left: 20px;
+    border-left: 2px solid var(--color-texto-claro); /* Barra divisoria */
+}
+
+/* Ícono del carrito */
+.carro-compras-boton img {
+    width: 24px;
+    height: 24px;
+}
+
+/* Contador */
+.carro-compras-items {
+    font-weight: bold;
+    color: var(--color-texto-claro);
+}
+/* esto es para que el carrito sea scrolleable a ver si funciona xd */
+.popup-carrito {
+    position: fixed;
+    top: 80px;
+    right: 0px;
+    bottom: 0;
+    left: unset;
+    transform: none;
+    margin: 0;
+    padding: 20px;
+    background: white;
+    border: none;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    z-index: 10000;
+    min-width: 400px;
+    max-width: 400px;
+    max-height: 90vh; /* Que ocupe como mucho el 90% de la altura de la ventana */
+    overflow-y: auto; /* Activa scroll si se pasa de contenido */
+}
+
+
+
+/* Esto elimina el fondo gris semiopaco por defecto de los <dialog> */
+::backdrop {
+    background-color: rgba(0, 0, 0, 0.00);
+}
+
+.popup-header {
+    display: flex;
+    justify-content: space-between; /* Espacia el título y el botón */
+    align-items: center; /* Centra verticalmente */
+    margin-bottom: 20px; /* Espacio debajo del encabezado */
+    padding-bottom: 10px; /* Pequeño padding interno */
+    border-bottom: 1px solid #eee; /* Línea separadora sutil */
+}
+
+.popup-header h2 {
+    margin: 0; /* Elimina el margen predeterminado del h2 */
+    color: var(--color-primario); /* Color de título */
+    font-size: 1.8em;
+}
+
+.popup-carrito form button,
+.btn-finalizar-compra {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 6px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.popup-carrito form button:hover,
+.btn-finalizar-compra:hover {
+    background-color: var(--color-secundario);
+}
+
+/* Nuevos estilos para los botones de cantidad y eliminar (más pequeños) */
+.eliminar-item,
+.sumar-cantidad,
+.restar-cantidad {
+    background-color: var(--color-primario); /* Mismo color de fondo */
+    color: white;
+    border: none;
+    padding: 4px 8px; /* <-- Padding más pequeño para hacerlos compactos */
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    /* Puedes ajustar el font-size si el texto 'X', '+' o '-' es muy grande */
+    font-size: 0.8em; /* Un poco más pequeño que el texto normal */
+}
+
+.eliminar-item:hover,
+.sumar-cantidad:hover,
+.restar-cantidad:hover {
+    background-color: var(--color-secundario); /* Mismo efecto hover */
+}
+
+/* Contenedor general de cada ítem en el carrito */
+#contenedor-carro article {
+    display: flex; /* Usamos flexbox para alinear la imagen y el texto horizontalmente */
+    align-items: center; /* Centra los ítems verticalmente */
+    gap: 5px; /* Espacio entre los elementos (imagen, nombre, etc.) */
+    padding: 10px 0; /* Un poco de padding arriba y abajo para cada ítem */
+    border-bottom: 1px solid var(--color-gris-claro); /* Separador entre ítems */
+}
+
+/* Imagen dentro del carrito */
+#contenedor-carro article .productos-fig {
+    /* Aquí es donde controlamos el tamaño de la imagen en el carrito */
+    width: 60px;  /* Ancho fijo para la imagen del carrito */
+    height: 60px; /* Alto fijo para la imagen del carrito */
+    min-width: 60px; /* Asegura que no se achique más allá de esto */
+    overflow: hidden; /* Oculta partes de la imagen si se desborda del contenedor */
+    border-radius: 4px; /* Un poco de borde redondeado para la imagen si quieres */
+}
+
+#contenedor-carro article .productos-fig img {
+    width: 100%; /* La imagen ocupa el 100% del contenedor de la figura */
+    height: 100%; /* La imagen ocupa el 100% del contenedor de la figura */
+    object-fit: cover; /* Recorta la imagen para que cubra el área sin distorsionarse */
+}
+
+/* Ajustes para el texto y botones dentro del carrito */
+#contenedor-carro article h4 {
+    margin: 0; /* Elimina márgenes por defecto del h4 */
+    font-size: 0.9em; /* Ajusta el tamaño de fuente si es muy grande */
+    flex-grow: 1; /* Permite que el nombre del producto ocupe el espacio restante */
+}
+
+#contenedor-carro article div { /* El div que contiene el precio */
+    white-space: nowrap; /* Evita que el precio se rompa en varias líneas */
+    font-weight: bold;
+}
+
+#contenedor-carro article .cantidad-valor {
+    min-width: 10px; /* Asegura un ancho mínimo para el número */
+    text-align: center;
+}
+
+/* REDIMENSION DE LA BARRA DE NAVEGACION PARA PANTALLAS TIPO CELULAR CON @MEDIA */
+/* Para pantallas pequeñas, la navegación puede ocupar su propia línea o apilarse */
+@media (max-width: 768px) {
+    main h2 {
+        padding-top: 30px;
+    }
+    main section {
+        padding-top: 100px;
+    }
+    main section p, main section ul li {
+        text-align: left;
+        padding: 10px;
+    }
+
+    .nuestro-local {
+        padding-top: 100px;
+    }
+
+    .imagen-local-informacion {
+        width: 95%;
+        max-width: unset; 
+        height: auto; 
+        margin: 15px auto;
+    }
+
+    .cabecera-principal {
+        flex-direction: column; /* Mantenemos el logo y la navegación apilados */
+        text-align: center;
+        padding: 8px 15px; /* Reducimos el padding para achicar la altura total del header */
+        justify-content: center; /* Centramos el contenido dentro del header */
+        align-items: center; /* Centramos verticalmente (si es flex-direction column, afecta horizontalmente) */
+        min-height: 80px; /* Asegura un alto mínimo para la cabecera */
+    }
+
+    .cabecera-principal a img {
+        height: 40px; /* Reducimos la altura del logo */
+        margin-bottom: 5px; /* Menos espacio entre logo y nav */
+
+    }
+
+    .menu-principal {
+        margin-top: 5px;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center; /* Centramos los enlaces horizontalmente */
+        align-items: center; /* Centramos verticalmente */
+        padding: 0 5px; /* Pequeño padding horizontal para la nav */      
+    }
+
+    .nav-principal a,
+    .menu-principal a {
+        margin: 0 3px; /* Espacio horizontal entre enlaces */
+        font-size: 0.85em; /* Reducimos el tamaño de la fuente para que quepan más */
+        padding: 3px 0; /* Pequeño padding vertical para los enlaces */
+        white-space: nowrap; /* Evita que el texto de los enlaces se rompa */
+    }
+
+    .popup-carrito {
+        /* Posicionamiento y tamaño para ocupar el ancho completo */
+        top: 110px; /* Ajusta este valor si tu navbar es más alta */
+        left: 10px; /* Deja un pequeño margen a la izquierda */
+        right: 10px; /* Deja un pequeño margen a la derecha */
+        width: auto; /* Permite que left y right definan el ancho */
+        max-width: calc(100% - 20px); /* El ancho máximo será 100% menos los 10px de left y 10px de right */
+                                      /* Esto es clave para que no se desborde y se vea con márgenes */
+        
+        /* Altura controlada para evitar que ocupe toda la pantalla */
+        height: auto;
+        max-height: 75vh; /* Puedes ajustar este valor (ej. 70vh, 80vh) */
+                          /* vh = viewport height. 75vh significa 75% de la altura de la ventana */
+        overflow-y: auto; /* Habilita el scroll vertical si el contenido excede max-height */
+
+        /* Otros estilos existentes o necesarios */
+        border-radius: 8px;
+        /* Asegúrate de que el padding interno del popup sea consistente */
+        padding: 20px; 
+    }
+    .popup-header h2 {
+        font-size: 1.5em; /* Ajusta el tamaño del título en móvil */
+    }
+    .popup-carrito form button {
+        padding: 6px 12px; /* Reduce el padding del botón en móvil */
+        font-size: 0.9em;
+    }
+
+    .pie-principal {
+        flex-direction: column; /* Apila las columnas */
+        align-items: center; /* Centra las columnas apiladas */
+        padding: 15px 10px;
+    }
+    .pie-principal section {
+        margin-bottom: 15px;
+        width: 100%; /* Ocupa todo el ancho */
+        max-width: 400px; /* Ancho máximo para columnas apiladas */
+    }
+    .pie-principal iframe {
+        height: 220px;
+        max-width: 100%;
+    }
+    .pie-principal h2, footer h3 {
+        margin-bottom: 8px; /* Menos espacio debajo de los títulos */
+    }
+}
+
+/* Ajuste del main en móviles */
+@media (max-width: 600px) {
+    main {
+        padding: 15px; /* Reducimos el padding general del main en móviles */
+        margin: 10px auto; /* Reducimos el margen vertical del main */
+    }
+
+    main > section img {
+        width: 90%;
+        height: auto;
+    } 
+
+    form {
+        padding: 20px 15px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .producto-tarjeta {
+        flex-direction: column; /* Apilamos los productos uno abajo del otro */
+        align-items: center; /* Centramos todo */
+        width: 90%;
+    } 
+}

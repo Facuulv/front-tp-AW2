@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="recursos/imagenes/cactus-chalito.png" type="image/x-icon">
+    <link rel="stylesheet" href="recursos/css/base.css">
+    <script type="module" src="./recursos/js/principal.js"></script>
+    <title>El Chalito - Catálogo</title>
+</head>
+<body>
+        <!-- popup -->
+        <dialog class="popup-carrito" id="popup-carrito">
+            <div class="popup-header">
+                <h2>Carrito</h2>
+                <form method="dialog">
+                    <button id="cerrar-popup-carro" class="btn-cerrar-popup">Cerrar</button>
+                </form>
+            </div>           
+            <section id="contenedor-carro">
+                <p>No hay productos</p>
+            </section>
+            <div class="popup-footer">
+                <p id="total-carrito">Total: $0</p>
+                <button id="finalizar-compra" class="btn-finalizar-compra">Finalizar Compra</button>
+            </div>
+        </dialog>
+        <!-- fin popup -->
+    <header class="cabecera-principal">
+        <a href="index.html">
+            <img src="recursos/imagenes/logochalito-transparente.png" alt="Logo Chalito">
+        </a>
+        <nav class="menu-principal">
+            <div class="menu-links">
+                <a href="index.html">
+                Inicio
+                </a>
+                <a href="catalogo.html">
+                    Catálogo
+                </a>
+                <a href="contacto.html">
+                    Contacto
+                </a>
+                <a href="visitanos.html">
+                    Visitanos
+                </a>
+            </div>            
+            <div class="carro-compras">
+                <div class="barra-divisoria"></div>
+                <button class="carro-compras-boton" id="abrir-popup-carro" aria-label="Abrir diálogo">
+                    <img
+                    src="./recursos/imagenes/carro.svg"
+                    alt="Icono carrito compras"
+                    />
+                    <span id="carro-cantidad-items" class="carro-cantidad-items">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main class="contenido-principal">
+        <section>
+            <h2>Categorías</h2>
+            <ul class="categorias-lista">
+                <li><button class="categoria-btn" data-categoria="hamburguesas"><img src="recursos/imagenes/smashburger3.png" alt="Boton con imagen Hamburguesa"><span class="categoria-nombre">Hamburguesas</span></button></li>
+                <li><button class="categoria-btn" data-categoria="sandwiches"><img src="recursos/imagenes/sandwich-imagen.jpg" alt="Boton con imagen Sandwich"><span class="categoria-nombre">Sándwiches</span></button></li>
+                <li><button class="categoria-btn" data-categoria="empanadas"><img src="recursos/imagenes/3empanadas.avif" alt="Boton con imagen Empanadas"><span class="categoria-nombre">Empanadas</span></button></li>
+                <li><button class="categoria-btn" data-categoria="papas"><img src="recursos/imagenes/papasfritas-salsa.avif" alt=""><span class="categoria-nombre">Papas Fritas</span></button></li>
+                <li><button class="categoria-btn" data-categoria="todos"><img src="recursos/imagenes/platos-variados2.avif" alt="Boton con imagen Todos los productos"><span class="categoria-nombre">Todos los productos</span></button></li>
+            </ul>
+        </section>
+        <section class="productos-catalogo" id="productos-catalogo">           
+            <!-- Aca va la carga dinamica de los productos -->
+        </section>
+    </main>
+    <footer class="pie-principal">
+        <section>
+            <h2>Nuestra Ubicación</h2>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.3790369040075!2d-63.757538523488044!3d-35.66766791446562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95c37d34abfa2fcf%3A0x9c4ed9a3f8d37d13!2sEL%20CHALITO!5e0!3m2!1ses!2sar!4v1746042568048!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </section>
+        <section>
+            <h2>Seguinos en nuestras redes</h2>
+            <ul>
+                <li>
+                    <a href="https://www.instagram.com/elchalito1/">
+                        <img src="recursos/imagenes/instagram.png" alt="Logo Instagram">
+                        Instagram
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/almacenelchalito">
+                        <img src="recursos/imagenes/facebook.png" alt="Logo Facebook">
+                        Facebook
+                    </a>
+                </li>
+            </ul>
+        </section>
+        <section>
+            <h2>Explorá</h2>
+            <ul>
+                <li>
+                    <a href="index.html">
+                        🏠 Volver a Inicio
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </footer>
+</body>
+</html>

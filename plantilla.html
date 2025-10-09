@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="recursos/imagenes/cactus-chalito.png" type="image/x-icon">
+    <title>El Chalito</title>
+</head>
+<body>
+    <!--Aca esta el logo de arriba a la izquierda y a la derecha irian las secciones-->
+    <header class="cabecera-principal">
+        <a href="index.html">
+            <img src="recursos/imagenes/logochalito-transparente.png" alt="Logo Chalito">
+        </a>
+        <nav class="menu-principal">
+            <div class="menu-links">
+                <a href="index.html">
+                Inicio
+                </a>
+                <a href="catalogo.html">
+                    Catálogo
+                </a>
+                <a href="contacto.html">
+                    Contacto
+                </a>
+                <a href="visitanos.html">
+                    Visitanos
+                </a>
+            </div>            
+            <div class="carro-compras">
+                <div class="barra-divisoria"></div>
+                <button class="carro-compras-boton" id="abrir-popup-carro" aria-label="Abrir diálogo">
+                    <img
+                    src="./recursos/imagenes/carro.svg"
+                    alt="Icono carrito compras"
+                    />
+                    <span id="carro-cantidad-items" class="carro-cantidad-items">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <!--Como esta es la plantilla base aca el main lo deje pelado, despues en index y las demas que hagamos deberiamos cambiar todo en el main-->
+    </main>
+    <!--Aca abajo hice una opcion para un pie de pagina. Esta separado por los divs, osea son como secciones (+ ordenado)
+    Cada div tiene un titulo h3 y una ul con li que serian Direccion, telefono y asi. Tambien en las otras secciones
+    Despues esta el mapa de google maps. El de "seguinos en nuestras redes" serian directo para apretar y que vaya a la red 
+    y tmb tendrian los logos. Lo ultimo de "Explorá" serian links para apretar y vovler a inicio y el otro para ir al catalogo-->
+    <footer class="pie-principal">        
+        <div>
+            <h3>Nuestra Ubicación</h3>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.3790369040075!2d-63.757538523488044!3d-35.66766791446562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95c37d34abfa2fcf%3A0x9c4ed9a3f8d37d13!2sEL%20CHALITO!5e0!3m2!1ses!2sar!4v1746042568048!5m2!1ses!2sar" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div>
+            <h3>Seguinos en nuestras redes</h3>
+            <ul>
+                <li>
+                    <img src="recursos/imagenes/instagram.png" alt="Logo Instagram" width="25">
+                    <a href="">
+                        Instagram
+                    </a>
+                </li>
+                <li>
+                    <img src="recursos/imagenes/facebook.png" alt="Logo Facebook" width="25">
+                    <a href="">
+                        Facebook
+                    </a>
+                </li>
+                <li>
+                    <img src="recursos/imagenes/social-media.png" alt="Logo Tik Tok" width="25">                 
+                    <a href="">
+                        Tik Tok
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div>
+            <h3>Explorá</h3>
+            <ul>
+                <li>
+                    <a href="index.html">
+                        🏠 Volver a Inicio
+                    </a>
+                </li>
+                <li>
+                    <a href="catalogo.html">
+                        📝 Ver Catálogo
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>

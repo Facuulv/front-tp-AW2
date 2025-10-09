@@ -1,0 +1,170 @@
+[
+    {
+        "id": 1,
+        "nombre": "Hamburguesa Clásica",
+        "descripcion": "Brioche, carne, cheddar, lechuga, tomate, aderezo de la casa. No incluye papas.",
+        "precio": 10000,
+        "imagen": "./recursos/imagenes/hamburguesa-clasica.jpg",
+        "categoria": "hamburguesas"
+    },
+    {
+        "id": 2,
+        "nombre": "Hamburguesa Cheeseburger",
+        "descripcion": "Brioche, carne, cheddar, panceta ahumado, aderezo de la casa. No incluye papas.",
+        "precio": 10500,
+        "imagen": "./recursos/imagenes/hamburguesa-cheeseburger.jpg",
+        "categoria": "hamburguesas"
+    },
+    {
+        "id": 3,
+        "nombre": "Hamburguesa La Funghi",
+        "descripcion": "Brioche, carne, queso ahumado, cebolla carmaelizada, hongos, aderezo de la casa. No incluye papas.",
+        "precio": 11000,
+        "imagen": "./recursos/imagenes/hamburguesa-funghi.jpg",
+        "categoria": "hamburguesas"
+    },
+    {
+        "id": 4,
+        "nombre": "Hamburguesa Whisky",
+        "descripcion": "Brioche, carne, cheddar, panceta ahumada, cebolla morada cocida, salsa barbacoa al whisky. No incluye papas.",
+        "precio": 11000,
+        "imagen": "./recursos/imagenes/hamburguesa-whisky.jpeg",
+        "categoria": "hamburguesas"
+    },
+    {
+        "id": 5,
+        "nombre": "Hamburguesa MC Thomson",
+        "descripcion": "Brioche, carne, provoleta, huevo frito, mayochimi, repollo curado. No incluye papas.",
+        "precio": 11000,
+        "imagen": "./recursos/imagenes/hamburguesa-mcthomson.jpg",
+        "categoria": "hamburguesas"
+    },
+    {
+        "id": 6,
+        "nombre": "Hamburguesa Bluecheese",
+        "descripcion": "Pan, carne, queso azul, rúcula, tomates cherry confitados, salsa. No incluye papas.",
+        "precio": 11000,
+        "imagen": "./recursos/imagenes/hamburguesa-bluecheese.jpg",
+        "categoria": "hamburguesas"
+    },
+    {
+        "id": 7,
+        "nombre": "Hamburguesa Weissman",
+        "descripcion": "Brioche, carne, cheddar, cebolla morada spread, pepinos encurtidos. No incluye papas.",
+        "precio": 11000,
+        "imagen": "./recursos/imagenes/hamburguesa-weissman.jpeg",
+        "categoria": "hamburguesas"
+    },
+    {
+        "id": 8,
+        "nombre": "Choripan",
+        "descripcion": "Pan, chorizo, mayochimi, lechuga y tomate. No incluye papas.",
+        "precio":  4000,
+        "imagen": "./recursos/imagenes/choripan.jpg",
+        "categoria": "sandwiches"
+    },
+    {
+        "id": 9,
+        "nombre": "Lomo",
+        "descripcion": "Pan, lomo, rúcula/lechuga, jamón cocido al natural, huevo frito, queso, tomate, mayonesa. No incluye papas.",
+        "precio": 17500,
+        "imagen": "./recursos/imagenes/lomo.jpg",
+        "categoria": "sandwiches"
+    },
+    {
+        "id": 10,
+        "nombre": "Vacío",
+        "descripcion": "Pan, vacío desmenuzado, pimientos asados, mozzarella, pategras ahumado, mayochimi. No incluye papas.",
+        "precio": 17000,
+        "imagen": "./recursos/imagenes/vacio.png",
+        "categoria": "sandwiches"
+    },
+    {
+        "id": 11,
+        "nombre": "Milanesa",
+        "descripcion": "Pan, milanesa ternera, jamón cocido al natural, queso, lechuga, tomate. No incluye papas.",
+        "precio": 16000,
+        "imagen": "./recursos/imagenes/milanesa.jpg",
+        "categoria": "sandwiches"
+    },
+    {
+        "id": 12,
+        "nombre": "Bondiola",
+        "descripcion": "Pan, bondiola desmenuzada, provoleta gratinada, coleslaw, salsa BBQ al whishy. No incluye papas.",
+        "precio": 15000,
+        "imagen": "./recursos/imagenes/bondiola.jpg",
+        "categoria": "sandwiches"
+    },
+    {
+        "id": 13,
+        "nombre": "Empanada de Bondiola",
+        "descripcion": "Bondiola desmenuzada y queso.",
+        "precio": 2000,
+        "imagen": "./recursos/imagenes/empanada-bondiola.jpg",
+        "categoria": "empanadas"
+    },
+    {
+        "id": 14,
+        "nombre": "Empanada de carne (vacío)",
+        "descripcion": "Vacío desmenuzado y queso provoleta.",
+        "precio": 2200,
+        "imagen": "./recursos/imagenes/empanada-carne.jpg",
+        "categoria": "empanadas"
+    },
+    {
+        "id": 15,
+        "nombre": "Empanada de Jamón y Queso",
+        "descripcion": "Jamón cocido y queso muzzarella.",
+        "precio": 2000,
+        "imagen": "./recursos/imagenes/empanada-jamonyqueso.jpg",
+        "categoria": "empanadas"
+    },
+    {
+        "id": 16,
+        "nombre": "Empanada de Cebolla y Queso",
+        "descripcion": "Cebolla salteada y queso muzzarella.",
+        "precio": 2000,
+        "imagen": "./recursos/imagenes/empanada-cebollayqueso.jpg",
+        "categoria": "empanadas"
+    },
+    {
+        "id": 17,
+        "nombre": "Empanada de Cebolla y Roquefort",
+        "descripcion": "Cebolla salteada y queso roquefort.",
+        "precio": 2000,
+        "imagen": "./recursos/imagenes/empanada-cebollayroquefort.jpg",
+        "categoria": "empanadas"
+    },
+    {
+        "id": 18,
+        "nombre": "Porcion de Papas Clásicas",
+        "descripcion": "Porcion de papas fritas clásicas.",
+        "precio": 3000,
+        "imagen": "./recursos/imagenes/papas-fritas.png",
+        "categoria": "papas"
+    },
+    {
+        "id": 19,
+        "nombre": "Papas con Cheddar",
+        "descripcion": "Papas clásicas con queso cheddar.",
+        "precio": 7000,
+        "imagen": "./recursos/imagenes/papas-cheddar.jpg",
+        "categoria": "papas"
+    },
+    {
+        "id": 20,
+        "nombre": "Papas BCM",
+        "descripcion": "Papas, queso cheddar, lomo, panceta ahumada y cebolla de verdeo.",
+        "precio": 11300,
+        "imagen": "./recursos/imagenes/papas-bcm.jpg",
+        "categoria": "papas"
+    },
+    {
+        "id": 21,
+        "nombre": "Papas Tasty Cream",
+        "descripcion": "Papas, panceta ahumada, cebolla de verdeo y crema.",
+        "precio": 9000,
+        "imagen": "./recursos/imagenes/papas-tastycream.jpg",
+        "categoria": "papas"
+    }
+]
